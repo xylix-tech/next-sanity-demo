@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'next-sanity-demo',
 
-  projectId: 'lciwglh6',
+  projectId: 'wiyv9kgi',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
